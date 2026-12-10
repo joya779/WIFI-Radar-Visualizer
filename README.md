@@ -14,3 +14,5 @@ Tweak the Code: Try changing cmap='magma' to cmap='jet' or cmap='coolwarm'. Chan
 Load REAL Data: If you want to replace my simulation with actual data recorded by researchers, download the Widar3 or NTU-Fi dataset (I can give you the direct links and a 5-line code snippet to load their .mat or .csv files into this exact same visualizer).
 
 Upgrade to AI: Once you see the pattern, the next logical step is to write 10 lines of code that say: "If the average brightness of the screen goes above 1.5, print('INTRUDER ALERT')". That is the birth of a real activity recognition system.
+
+## 
