@@ -4,9 +4,9 @@ import matplotlib.pyplot as plt
 import os
 
 # ==========================================
-# 1. LOAD THE METADATA (The screenshot you showed)
+# 1. LOAD THE METADATA
 # ==========================================
-# Replace this with the actual name of the CSV file from your screenshot
+# Replace this with the actual name of the CSV file
 metadata_csv = 'data/archive/Multitask/HumanActivityRecognition/metadata/sample_metadata.csv'  # <--- UPDATE THIS LINE
 df = pd.read_csv(metadata_csv)
 
@@ -15,8 +15,7 @@ print("📂 Metadata loaded successfully!")
 # ==========================================
 # 2. PICK TWO ACTIVITIES TO COMPARE
 # ==========================================
-# Let's grab the first file path for 'jumping' and 'walking'
-# (If your dataset uses 'running' instead of 'walking', change it below)
+# Let's grab the first file path for 'jumping', 'running', 'seated-breathing', and 'walking'
 try:
     jump_row = df[df['activity'] == 'jumping'].iloc[0]
     walk_row = df[df['activity'] == 'walking'].iloc[0] 
@@ -24,7 +23,7 @@ try:
     seated_breathing_row = df[df['activity'] == 'seated-breathing'].iloc[0] 
 
 except IndexError:
-    print("⚠️ Couldn't find 'jumping' or 'walking'. Check the exact spelling in your CSV!")
+    print("⚠️ Couldn't find one or more specified activities. Check the exact spelling in your CSV!")
     print("Available activities:", df['activity'].unique())
 
 base_data_folder = os.path.join('data', 'archive', 'Multitask')
