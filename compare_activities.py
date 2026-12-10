@@ -3,6 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import os
 
+# Note: this file is used to explore the wifi signal print of different activities. it uses the data from the website https://www.kaggle.com/datasets/guozhenjennzhu/csi-bench
 # ==========================================
 # 1. LOAD THE METADATA
 # ==========================================
